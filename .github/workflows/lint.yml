@@ -5,4 +5,4 @@ on:
 
 jobs:
   lint:
-    uses: charmbracelet/meta/.github/workflows/lint.yml@main
+    uses: charmbracelet/meta/.github/workflows/lint.yml@28b2b9903a309c7119db063328f8d1c46f3e064c # main
